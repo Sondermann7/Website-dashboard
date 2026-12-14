@@ -1,0 +1,72 @@
+{
+  "name": "talking-head-explainer",
+  "learned_from": "69s creator reel (talking head + screen-recording b-roll), analysed 2026-12-14",
+  "observed": {
+    "length_s": 69,
+    "words_per_second": 3.5,
+    "structure": [
+      "0-9s    tight face shot, hook banner pinned at top the whole time",
+      "9-14s   same shot, slightly wider (framing change on the sentence break)",
+      "14-47s  b-roll takes the frame (screen recordings, one per talking point, 3-9s each), speaker stays in the bottom-right corner",
+      "47-57s  back to full face for the proof / opinion beat",
+      "57-62s  b-roll card pinned top while face stays full frame",
+      "62-65s  big one-word keyword card for the comment CTA",
+      "65-69s  frame dims, handle centred (end card)"
+    ],
+    "captions": "2-4 words at a time, sentence case, white bold sans, soft dark outline, centred at ~75% height, never animated word-by-word",
+    "pacing": "no dead air between sentences; new visual every 3-9s once b-roll starts"
+  },
+  "output": { "width": 1080, "height": 1920, "fps": 30 },
+  "cut": {
+    "max_gap": 0.45,
+    "pad_pre": 0.06,
+    "pad_post": 0.12,
+    "zoom_cycle": [1.0, 1.08],
+    "zoom_anchor_y": 0.38
+  },
+  "captions": {
+    "font": "Inter",
+    "font_file": "Inter-Bold.otf",
+    "size": 54,
+    "y": 0.75,
+    "max_words": 4,
+    "max_chars": 22,
+    "color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline": 3,
+    "shadow": 2,
+    "case": "sentence"
+  },
+  "hook": {
+    "seconds": 9,
+    "font_file": "Inter-SemiBold.otf",
+    "size": 64,
+    "y": 0.075,
+    "box_color": "#000000",
+    "text_color": "#FFFFFF",
+    "radius": 22,
+    "pad_x": 30,
+    "pad_y": 16
+  },
+  "card": {
+    "font_file": "Inter-ExtraBold.otf",
+    "size": 150,
+    "y": 0.07,
+    "box_color": "#000000",
+    "text_color": "#FFFFFF",
+    "radius": 44,
+    "pad_x": 60,
+    "pad_y": 44
+  },
+  "broll": {
+    "default_layout": "pip",
+    "pip": { "width": 0.46, "margin": 28, "radius": 40, "face_crop": [0.10, 0.05, 0.80, 0.5625], "caption_y": 0.625 },
+    "pip_area": [0.04, 0.05, 0.92, 0.53],
+    "card_area": [0.08, 0.06, 0.84, 0.30],
+    "radius": 28,
+    "image_zoom": 0.05
+  },
+  "watermark": { "text": "", "size": 26, "x": 0.84, "y": 0.175, "opacity": 0.9 },
+  "end_card": { "seconds": 3.5, "dim": 0.72, "size": 44 },
+  "audio": { "lufs": -14, "music_gain_db": -24 }
+}

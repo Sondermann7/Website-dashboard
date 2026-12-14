@@ -22,3 +22,15 @@ data/**/*.bak-*
 # OS cruft
 .DS_Store
 Thumbs.db
+
+# video editor: keep edit files, ignore media
+video/projects/**/raw/
+video/projects/**/broll/
+video/projects/**/out/
+video/projects/**/music/
+video/**/*.mp4
+video/**/*.mov
+video/**/*.m4a
+video/**/*.wav
+video/**/*.mp3
+__pycache__/
