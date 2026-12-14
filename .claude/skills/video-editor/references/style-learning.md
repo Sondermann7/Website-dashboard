@@ -5,9 +5,9 @@ Goal: a `styles/<name>.json` that makes the user's footage feel like the referen
 ## 1. Measure
 
 ```bash
-python3 <SKILL>/scripts/inspect.py ref.mp4 ref_qa --fps 1          # sheets + cuts + avg shot length
+python3 <SKILL>/scripts/look.py ref.mp4 ref_qa --fps 1          # sheets + cuts + avg shot length
 python3 <SKILL>/scripts/transcribe.py ref.mp4 ref_words.json       # pace, script structure
-python3 <SKILL>/scripts/inspect.py ref.mp4 ref_qa --at 3 20 60     # full-res frames to read small text
+python3 <SKILL>/scripts/look.py ref.mp4 ref_qa --at 3 20 60     # full-res frames to read small text
 ```
 
 Open every sheet. From `ref_words.json` compute words per second and where the sentences break.

@@ -24,7 +24,7 @@ python3 <SKILL>/scripts/transcribe.py raw/take.mp4 words.json --model small.en
 python3 <SKILL>/scripts/autocut.py raw/take.mp4 words.json edit.json --style talking-head-explainer
 # ... make the editorial decisions in edit.json (next section) ...
 python3 <SKILL>/scripts/render.py edit.json out/draft.mp4 --draft     # fast, half-res
-python3 <SKILL>/scripts/inspect.py out/draft.mp4 out/qa --fps 0.5     # then LOOK at the sheets
+python3 <SKILL>/scripts/look.py out/draft.mp4 out/qa --fps 0.5     # then LOOK at the sheets
 python3 <SKILL>/scripts/render.py edit.json out/review.mp4            # 1080x1920 review MP4
 ```
 

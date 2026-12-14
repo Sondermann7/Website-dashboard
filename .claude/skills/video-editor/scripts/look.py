@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Look at a video: timestamped contact sheets + cut list + pacing numbers.
 
-usage: inspect.py <video> <out_dir> [--fps 1] [--at 12.5 40 61] [--cols 5] [--rows 4]
+usage: look.py <video> <out_dir> [--fps 1] [--at 12.5 40 61] [--cols 5] [--rows 4]
 
 Use it two ways:
   1. QA a render  -> open the sheets and check captions, b-roll, cards, end card.
