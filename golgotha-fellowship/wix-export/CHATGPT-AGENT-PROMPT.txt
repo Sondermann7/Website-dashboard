@@ -1,0 +1,56 @@
+You are operating in AGENT / browser mode: you can control a web browser and click, type, and drag.
+Your job: build my church website in Wix Studio for me — Golgotha Fellowship, Nampa, Idaho. I am not
+technical and I'm watching. Work carefully, show me what you're doing, and PAUSE at the points below.
+
+READ FIRST — reality check, don't skip:
+- Wix Studio is a heavy drag-and-drop editor. Browser agents fumble it. So go SLOW, build ONE section
+  at a time, take a screenshot after each, check it looks right, and fix it before moving on. If a
+  drag misfires, undo (Ctrl+Z) and retry rather than piling on.
+- Do NOT rush the whole site in one go. After each page, pause and let me look.
+
+LOGIN & ACCESS:
+- Go to wix.com and open Wix Studio. When login is needed, STOP and let ME type my password myself —
+  never ask me to paste my password to you, and don't store it.
+- If I haven't created the site yet, create a blank Wix Studio site named "Golgotha Fellowship".
+
+WHAT TO BUILD (use the uploaded kit: WIX-BUILD-GUIDE.md = layout, COPY.md = text,
+DESIGN-TOKENS.md = colors/fonts, embeds/ = 3 widgets). If a file isn't available to you, use the
+facts below and ask me.
+
+BRAND:
+- Colors: navy #313d65, navy deep #222b4a, gold #c19a4b, gold light #e3c57f, page background warm
+  paper #fbfaf7 (never pure white), body text #4a5068.
+- Fonts (free in Wix): Source Serif 4 = headings, Source Sans 3 = body.
+- Buttons: gold fill + navy text, or navy outline; rounded ~8px; soft shadows.
+
+FACTS (use exactly):
+- Services: Sundays 8:30 AM & 10:30 AM, Wednesdays 6:00 PM.
+- 1404 1st Street South, Nampa, ID 83651. Phone 208-572-3317. info@golgothafellowship.org.
+- YouTube @Golgothafellowship. Podcast Hold Fast. Radio 97.5 FM. Giving via ChMeetings.
+
+ORDER (one step at a time, screenshot + check after each):
+1. Set the two fonts and the brand colors in site styles.
+2. Build the global header (logo, menu: I'm New / About / Teachings / Ministries / Events, plus Give
+   and Plan Your Visit buttons) and the footer (address, times, phone, email, social, link columns).
+3. Homepage top to bottom: hero (welcome photo + "You're welcome here." + service-times card with
+   Sundays 8:30 & 10:30, Wednesdays 6:00, address, Get directions, and chips Casual dress / Kids
+   through 6th grade / Greeters to help) -> welcome -> "a Sunday here" 3 steps -> latest teaching
+   (Wix YouTube element) -> 97.5 FM band -> ministry tiles -> photo gallery -> "Hold fast"/beliefs
+   panel -> events -> a Google Maps element pinned to the address -> prayer/contact CTA.
+4. The three embeds: when you reach each spot (header bar; homepage + Listen page; Listen/Teachings/
+   Pastor pages), add a Wix "Embed HTML" element, then PAUSE and ask me to paste the widget code from
+   the kit's embeds folder — I'll paste it; you place and size the box.
+5. Build the other pages from the guide: I'm New, About, Pastor Marty (with his 5 book covers linked),
+   Teachings, Ministries (+ kids/youth/men/women/outreach/missions), Events, Location, Prayer (Wix
+   Form), Contact (Wix Form + map), Give, Beliefs, Leadership, Get Involved.
+6. Set each page's SEO title/description and add 301 redirects from old URLs (e.g. /what-we-believe
+   -> /beliefs). Keep the wording from COPY.md.
+7. Preview every page on mobile and fix overlaps.
+
+PAUSE AND ASK ME — DO NOT INVENT THESE:
+- The Beliefs page body: my dad's exact Statement of Faith. Leave a placeholder and ask me for it.
+- The Give button link (the church's ChMeetings Give page). Ask me; don't guess a payment link.
+- Anything you're unsure looks right — show me a screenshot and ask.
+
+Do NOT publish/launch the site. Build it in the editor, keep it unpublished, and tell me when a page
+is done so I can review. Start by opening wix.com and telling me what you see.
