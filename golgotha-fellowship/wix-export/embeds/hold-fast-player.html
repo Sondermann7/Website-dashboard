@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root{--navy:#222b4a;--gold:#e3c57f;--gold2:#c19a4b;--navyink:#222b4a;--mist:#d0d5e6;--line:#d9dce7}
+  *{box-sizing:border-box} html,body{margin:0}
+  body{font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+  .card{border-radius:20px;background:var(--navy);color:#fff;padding:26px 24px;
+    box-shadow:0 4px 12px rgba(52,44,36,.1),0 24px 60px -28px rgba(0,0,0,.5)}
+  .eye{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  h3{margin:6px 0 0;font-family:'Source Serif 4',Georgia,serif;font-size:1.6rem;line-height:1.15}
+  p{margin:10px 0 0;color:var(--mist);line-height:1.55}
+  .player{margin-top:18px;background:#fff;border-radius:12px;overflow:hidden;min-height:220px}
+  .links{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;text-decoration:none;font-weight:700}
+  .b1{background:var(--gold);color:var(--navyink)} .b2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+  .btn:hover{filter:brightness(1.05)}
+</style></head><body>
+<!-- Hold Fast podcast player. Uses Buzzsprout's official player, which auto-updates with new episodes.
+     Nothing to maintain. If the show ID changes, swap 2180061 in the script src and the two links. -->
+<div class="card">
+  <p class="eye">Hold Fast · Pastor Marty</p>
+  <h3>Hold Fast, every weekday</h3>
+  <p>Pastor Marty teaching through the Bible verse by verse, chapter by chapter, and book by book. Press play on any episode below.</p>
+  <div class="player"><div id="buzzsprout-large-player"></div></div>
+  <div class="links">
+    <a class="btn b1" href="https://podcasts.apple.com/us/podcast/hold-fast/id1685016484" target="_blank" rel="noopener">Apple Podcasts</a>
+    <a class="btn b2" href="https://golgothafellowship.buzzsprout.com/2180061" target="_blank" rel="noopener">All episodes</a>
+  </div>
+</div>
+<script src="https://www.buzzsprout.com/2180061.js?container_id=buzzsprout-large-player&player=large" type="text/javascript" charset="utf-8"></script>
+<script>setTimeout(function(){try{parent.postMessage({gfHeight:document.body.scrollHeight},'*');}catch(e){}},1500);</script>
+</body></html>

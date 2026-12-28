@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root{--navy:#222b4a;--gold:#e3c57f;--red:#b3261e}
+  *{box-sizing:border-box} html,body{margin:0}
+  body{font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+  a.bar{display:flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:9px 16px;
+    background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:1rem;line-height:1.2;text-align:center}
+  a.bar:hover{text-decoration:underline}
+  .dot{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:p 1.8s ease-out infinite;flex:0 0 auto}
+  @keyframes p{70%{box-shadow:0 0 0 9px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+  @media(prefers-reduced-motion:reduce){.dot{animation:none}}
+  .up{font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+  .off{display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:8px 16px;background:var(--navy);
+    color:#fff;font-size:.95rem;font-weight:600;text-align:center}
+  .off a{color:var(--gold);font-weight:700;text-decoration:underline;margin-left:4px}
+</style></head><body>
+<!-- Shows a red "Live now" bar only during service times (Idaho time), set on the visitor's device.
+     Sunday 8:15 AM-12:15 PM and Wednesday 5:45-7:30 PM. Links to the church's YouTube live page. -->
+<a class="bar" id="live" href="https://www.youtube.com/@Golgothafellowship/live" target="_blank" rel="noopener" hidden>
+  <span class="dot"></span><span><span class="up">Live now</span> · Watch the service on YouTube →</span></a>
+<div class="off" id="off" hidden>Live on YouTube Sundays 8:30 &amp; 10:30 AM · Wednesdays 6:00 PM
+  <a href="https://www.youtube.com/@Golgothafellowship" target="_blank" rel="noopener">Our channel</a></div>
+<script>
+(function(){
+  var W=[{d:0,s:495,e:735},{d:3,s:1065,e:1170}]; // minutes from midnight, Idaho time
+  function nowIdaho(){var p={};try{new Intl.DateTimeFormat('en-US',{timeZone:'America/Boise',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    var days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];return{d:days.indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)};}catch(e){var t=new Date();return{d:t.getDay(),m:t.getHours()*60+t.getMinutes()};}}
+  function check(){var n=nowIdaho(),live=false;W.forEach(function(w){if(w.d===n.d&&n.m>=w.s&&n.m<w.e)live=true;});
+    document.getElementById('live').hidden=!live;document.getElementById('off').hidden=live;
+    try{parent.postMessage({gfHeight:document.body.scrollHeight},'*');}catch(e){}}
+  check();setInterval(check,60000);
+})();
+</script></body></html>
